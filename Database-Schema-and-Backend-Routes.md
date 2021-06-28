@@ -46,17 +46,37 @@ destination_id belongs to destination
 
 destination_id belongs to destination
 
+
+
 ## `Bookings`
 
 | column name    | data type | details                   |
 |----------------|-----------|---------------------------|
 | id             | integer   | not null, primary key     |
+| user_id        | integer   | not null                  |
 | destination    | string    | not null                  |
 | lodging        | string    | not null                  |
 | activities     | string    |                           |
 
+* user_id belongs to the users table
 * destination, lodging, and activities are strings because they pull from the names of the tables each individual item is related to.
 * each booking must have a destination and lodging, but activities are not required
+
+
+
+## `Reviews`
+
+| column name    | data type | details                   |
+|----------------|-----------|---------------------------|
+| id             | integer   | not null, primary key     |
+| user_id        | integer   | not null                  |
+| destination_id | integer   |                           |
+| lodging_id     | integer   |                           |
+| activity_id    | integer   |                           |
+| content        | string    | not null                  |
+
+* user_id belongs to user table
+* destination_id, lodging_id, and activity_id are nullable because the review can only be about one of them 
 
 
 
