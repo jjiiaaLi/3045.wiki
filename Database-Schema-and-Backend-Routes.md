@@ -79,6 +79,28 @@ destination_id belongs to destination
 * destination_id, lodging_id, and activity_id are nullable because the review can only be about one of them 
 
 
+## `User`
+* /api/User
+  * ADD a new User
+* /api/User/:id
+  * PUT(edit),DELETE a user
+
+
+## `Bookings`
+* /api/Bookings/:id
+  * GET a specific booking by primary key
+* /api/Bookings/
+  * POST a new Booking
+* /api/Bookings/:id
+  * PUT edit a Booking
+* /api/Bookings/:id
+  * DELETE a Booking by PK
+
+## `Reviews`
+* /api/Reviews
+  * ADD, create a new review
+* /api/Reviews/:id
+  * PUT(edit), DELETE a specific review by PK
 
 
 
