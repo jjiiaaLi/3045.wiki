@@ -57,6 +57,8 @@ destination_id belongs to destination
 | destination    | string    | not null                  |
 | lodging        | string    | not null                  |
 | activities     | string    |                           |
+| start_date     | datetime  | not null                  |
+| end_date       | datetime  | not null                  |
 
 * user_id belongs to the users table
 * destination, lodging, and activities are strings because they pull from the names of the tables each individual item is related to.
