@@ -31,7 +31,8 @@
 | id             | integer   | not null, primary key     |
 | name           | string    | not null                  |
 | attributes     | string    | not null                  |
-| destination_id | integer   | not null
+| destination_id | integer   | not null                  |
+| image          | string    | not null                  |
 
 destination_id belongs to destination
 
@@ -43,6 +44,7 @@ destination_id belongs to destination
 | name           | string    | not null                  |
 | attributes     | string    | not null                  |
 | destination_id | integer   | not null                  |
+| image          | string    | not null                  |
 
 destination_id belongs to destination
 
