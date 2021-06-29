@@ -1,15 +1,4 @@
-Wire Frames and Frontend Routes
-
-
-
-
-
-
-
-
-
-
-
+Frontend Routes
 
 
 ## `Front End Routes`
