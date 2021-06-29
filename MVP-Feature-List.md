@@ -27,3 +27,6 @@ In the year 3045 human beings have all but made the planet inhospitable.  The hu
 * Logged in users are able to edit or delete the reviews/comments that they themselves have created and no one elses.
 
 
+## 5. Searches
+
+* Users can search for the type of destination they want and find recommendations from pre seeded data
