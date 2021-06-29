@@ -22,7 +22,7 @@
 | id             | integer   | not null, primary key     |
 | name           | string    | not null                  |
 | summary        | string    | not null                  |
-
+| images         | string    | not null                  |
 
 ## `Lodgings`
 
