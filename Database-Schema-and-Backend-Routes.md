@@ -75,8 +75,6 @@ destination_id belongs to destination
 | id             | integer   | not null, primary key     |
 | user_id        | integer   | not null                  |
 | destination_id | integer   |                           |
-| lodging_id     | integer   |                           |
-| activity_id    | integer   |                           |
 | content        | string    | not null                  |
 
 * user_id belongs to user table
